@@ -1,0 +1,20 @@
+[
+  {
+    "name": "supported",
+    "reference": "Customers may return unopened items within 30 days.",
+    "answer": "Customers may return unopened items within 30 days.",
+    "expected": ["supported"]
+  },
+  {
+    "name": "unsupported",
+    "reference": "Customers may return unopened items within 30 days.",
+    "answer": "Customers may repair electronics at no cost.",
+    "expected": ["unsupported"]
+  },
+  {
+    "name": "mixed",
+    "reference": "Customers may return unopened items within 30 days. Refunds are issued to the original payment method.",
+    "answer": "Customers may return unopened items within 30 days. Refunds are issued as store credit.",
+    "expected": ["supported", "unsupported"]
+  }
+]
